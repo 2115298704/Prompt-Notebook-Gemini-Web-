@@ -1,0 +1,105 @@
+/* 侧边栏容器 */
+#llm-notebook-sidebar {
+  position: fixed;
+  top: 0;
+  right: -320px; /* 默认隐藏 */
+  width: 320px;
+  height: 100vh;
+  background-color: #ffffff;
+  box-shadow: -2px 0 10px rgba(0,0,0,0.15);
+  z-index: 999999; /* 确保在最上层 */
+  transition: right 0.3s ease;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+#llm-notebook-sidebar.open {
+  right: 0;
+}
+
+/* 悬浮切换按钮 */
+#llm-notebook-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 999999;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* 侧边栏内部布局 */
+.sidebar-header {
+  padding: 15px;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.sidebar-header h3 { margin: 0; font-size: 16px; color: #333; }
+.close-btn { cursor: pointer; border: none; background: none; font-size: 16px; }
+
+.sidebar-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 15px;
+}
+
+/* 目录树样式 */
+.notebook-item {
+  margin-bottom: 10px;
+}
+.notebook-title {
+  font-weight: bold;
+  padding: 6px;
+  background: #eaeaea;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+.note-list {
+  padding-left: 15px;
+  margin-top: 5px;
+}
+.note-item {
+  padding: 6px;
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  margin-bottom: 4px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+.note-item:hover { background: #e8f0fe; }
+
+/* 按钮及输入框样式 */
+.action-btn {
+  background: none;
+  border: none;
+  color: #1a73e8;
+  cursor: pointer;
+  font-size: 12px;
+}
+.add-zone {
+  padding: 10px 15px;
+  border-top: 1px solid #ddd;
+  background: #f9f9f9;
+}
+.add-zone input, .add-zone textarea {
+  width: 100%;
+  margin-bottom: 5px;
+  box-sizing: border-box;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}

@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "LLM 助手笔记本",
+  "version": "1.0.0",
+  "description": "在 Gmail 和大模型页面侧边栏提供目录结构笔记本，方便快速提问。",
+  "permissions": [
+    "storage"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://mail.google.com/*",
+        "https://chatgpt.com/*",
+        "https://claude.ai/*",
+        "https://gemini.google.com/*"
+      ],
+      "css": ["content.css"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "128": "icon.png"
+  }
+}
